@@ -1,0 +1,48 @@
+.error-message {
+    color: red;
+    font-size: 12px;
+    margin-top: 0;
+    min-height: 14px;
+}
+
+.form-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.task-form {
+    width: 100%;
+    max-width: 450px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, .15);
+
+}
+
+.input-box {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.input-box input,
+.input-box select,
+.input-box textarea {
+    width: 100%;
+    padding: 12px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    cursor: pointer;
+}

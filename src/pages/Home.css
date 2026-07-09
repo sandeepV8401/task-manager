@@ -1,0 +1,12 @@
+.form-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.card-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    overflow-y: auto;
+    gap: 20px;
+}
