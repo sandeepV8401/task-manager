@@ -41,6 +41,11 @@
     box-sizing: border-box;
 }
 
+.input-box textarea {
+    resize: none;
+    height: 48px;
+}
+
 .btn {
     width: 100%;
     padding: 12px;
