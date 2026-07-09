@@ -39,11 +39,14 @@
     border-radius: 6px;
     outline: none;
     box-sizing: border-box;
+    font-family: inherit;
 }
 
 .input-box textarea {
     resize: none;
     height: 48px;
+    font-family: inherit;
+
 }
 
 .btn {
