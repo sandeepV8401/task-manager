@@ -63,7 +63,7 @@ const AddForm = () => {
               required: { value: true, message: "*Priority is mandatory" },
             })}
           >
-            <option value="">Select</option>
+            <option value="">Priority</option>
             <option value="Low">Low</option>
             <option value="Medium">Medium</option>
             <option value="High">High</option>

@@ -15,4 +15,16 @@
     flex-direction: column;
 
     gap: 12px;
+    background: lightgrey;
+}
+
+.card-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-actions button {
+    padding: 4px 10px;
+    border-radius: 4px;
 }
